@@ -1,0 +1,12 @@
+{
+  "name": "suits-design-system",
+  "description": "Plugins for designing Suits in Figma",
+  "owner": { "name": "Dimasena" },
+  "plugins": [
+    {
+      "name": "suits",
+      "source": "./plugins/suits",
+      "description": "Suits design system: rules for building Figma layouts, component catalog, tokens"
+    }
+  ]
+}

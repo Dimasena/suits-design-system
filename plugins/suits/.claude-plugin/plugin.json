@@ -1,0 +1,7 @@
+{
+  "name": "suits",
+  "description": "Suits design system: rules for building Figma layouts, component catalog, tokens",
+  "version": "1.0.0",
+  "author": { "name": "Dimasena" },
+  "keywords": ["figma", "design-system", "suits"]
+}
