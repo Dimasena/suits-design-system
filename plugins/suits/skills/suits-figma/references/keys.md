@@ -11,6 +11,7 @@ How to insert:
 | Component | Node id | Set / component key |
 |---|---|---|
 | Logo | `151:10` | `d79463f207e4f08dcbbdb8e0e7105f45f7029c51` |
+| Mascot | `278:91` | `4a99a74647adabe3795e8c8260a2621659e258ff` |
 | Button | `152:146` | `e8668e68e67f86142071e3c83b6027301301d5cb` |
 | Input | `153:62` | `9e57f6ceec93fe2e45da4dc379fe48559ea84e38` |
 | Segmented control | `155:17` | `176927fbe721069b0d1baf827a2b8ae5036021ae` |
@@ -40,7 +41,7 @@ How to insert:
 
 ## Logo
 
-Gold mark + Inter wordmark. On dark for sidebar and navy hero panels, On light for cream/white surfaces.
+Lapels mark (navy jacket, white shirt, gold tie) + Inter wordmark. On light is the default (sidebar, Top bar, auth panels); On dark only on navy surfaces.
 
 | Property | Type | Values / default |
 |---|---|---|
@@ -50,6 +51,20 @@ Gold mark + Inter wordmark. On dark for sidebar and navy hero panels, On light f
 |---|---|
 | Theme=On dark | `a1ea188bc417180318808514adf713bd809edcd4` |
 | Theme=On light | `01ea61e990b5d2223c06f33b020f2978625a7a95` |
+
+## Mascot
+
+Lex the owl. Welcome, success, waiting and empty moments. One per screen, never on `surface/brand`, scale proportionally (mobile 96–160 wide, desktop panels 200).
+
+| Property | Type | Values / default |
+|---|---|---|
+| Pose | VARIANT | Hi / Celebrate / Thinking |
+
+| Variant | Key |
+|---|---|
+| Pose=Hi | `2e53c878985c955a4381fe491dd44e473f19f439` |
+| Pose=Celebrate | `985420a029b580b2685aa7b7c85f11ac2283b93f` |
+| Pose=Thinking | `083f5098844fab7fc2f4ba92ba7efadb6ff8dc32` |
 
 ## Button
 
@@ -335,12 +350,13 @@ KPI card: label, big Inter Semi Bold value, colored delta. Rows of 3–4 on desk
 
 ## Nav item
 
-Sidebar navigation row on surface/brand: dot indicator + label. Normally used through Sidebar.
+Sidebar navigation row on the white Sidebar: Navigation/* icon + label. Default and Hover: `text/secondary`, `icon/muted`; Active: `surface/selected`, `text/primary`, icon `action/primary`. Normally used through Sidebar.
 
 | Property | Type | Values / default |
 |---|---|---|
 | State | VARIANT | Default / Hover / Active |
 | Label | TEXT | "Home" |
+| Icon | INSTANCE_SWAP | Navigation/Home (set per item; recolor the icon vector after swapping) |
 
 | Variant | Key |
 |---|---|
@@ -355,13 +371,13 @@ Signed-in user at the bottom of the Sidebar. Single component, key `4f0f99a2c61b
 | Property | Type | Values / default |
 |---|---|---|
 | Name | TEXT | "Alex Morgan" |
-| Role | TEXT | "Associate · Litigation" |
+| Role | TEXT | "Law student · LSAT" |
 
 Exposed nested instance: `avatar` → `Initials`.
 
 ## Sidebar
 
-Desktop app navigation, 280×1024 on surface/brand: Logo, 5 Nav items, Profile chip at the bottom. Left edge of every desktop in-app screen, height Fill.
+Desktop app navigation, 280×1024, white (`surface/page`) with a 1 px right border: Logo On light, 5 Nav items with Navigation/* icons, Profile chip (`surface/subtle`) at the bottom. Left edge of every desktop in-app screen, height Fill.
 
 | Property | Type | Values / default |
 |---|---|---|

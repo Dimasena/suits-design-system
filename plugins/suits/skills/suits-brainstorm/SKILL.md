@@ -1,6 +1,6 @@
 ---
 name: suits-brainstorm
-description: "v1.1.0 — Turns a Suits feature idea into a brief and a FigJam flowchart before any screens are drawn. Asks questions one at a time, offers options, lists screens with codes and waits for approval, then writes features/<feature>/brief.md and draws the flowchart with generate_diagram. Draws no mockups. Use when the user has a new Suits feature, flow or scenario idea, asks to brainstorm, plan screens, write a brief or make a flowchart before design. Triggers: Suits, brainstorm, бриф, идея фичи, сценарий, флоу, блок-схема, flowchart, screen list."
+description: "v1.2.0 — Turns a Suits feature idea into a brief and a FigJam flowchart before any screens are drawn. Asks questions one at a time, offers options, lists screens with codes and waits for approval, then writes features/<feature>/brief.md and draws the flowchart with generate_diagram. Draws no mockups. Use when the user has a new Suits feature, flow or scenario idea, asks to brainstorm, plan screens, write a brief or make a flowchart before design. Triggers: Suits, brainstorm, бриф, идея фичи, сценарий, флоу, блок-схема, flowchart, screen list."
 ---
 
 # Suits brainstorm — from idea to brief and flowchart

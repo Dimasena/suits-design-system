@@ -1,6 +1,6 @@
 ---
 name: suits-figma
-description: "v1.1.0 — Building Figma layouts on the Suits design system (LSAT and bar exam prep, navy on white, Inter, gold logo accent): component catalog, tokens, sizes, desktop and mobile rules, plus laying out a feature flow as a section with lanes, screen codes, labels, notes and arrows from a FigJam flowchart. Use when building any Suits screen, form, onboarding step, dashboard, card, list, settings, checkout, modal or mobile layout; when choosing a component, color, spacing, text style, icon or size; when laying out a flow, section or scenario by brief; when reviewing a Suits mockup. Triggers: Suits, дизайн-система Suits, собери экран, макет, мобильная версия, флоу, секция, сценарий по брифу, компонент, токен, Figma layout."
+description: "v1.2.0 — Building Figma layouts on the Suits design system (LSAT and bar exam prep, navy on white, Inter, Lapels logo, Lex the owl mascot): component catalog, tokens, sizes, desktop and mobile rules, plus laying out a feature flow as a section with lanes, screen codes, labels, notes and arrows from a FigJam flowchart. Use when building any Suits screen, form, onboarding step, dashboard, card, list, settings, checkout, modal or mobile layout; when choosing a component, color, spacing, text style, icon or size; when laying out a flow, section or scenario by brief; when reviewing a Suits mockup. Triggers: Suits, дизайн-система Suits, собери экран, макет, мобильная версия, флоу, секция, сценарий по брифу, компонент, токен, Figma layout."
 ---
 
 # Suits design system — how to build layouts
@@ -53,7 +53,8 @@ Source file: **UI-UX**, fileKey `X5edmJw6NnG64psO3ee7s7`. Components, variables,
 | List of past sessions | Session row (Last=True on the final row) | inside a card |
 | "or continue with" / group separator | Divider (With label True / False) | Fill width |
 | User initials | Avatar S (40) or L (96) | — |
-| Brand | Logo: On dark on navy, On light on white | — |
+| Brand | Logo (Lapels mark): On light on white and subtle surfaces, On dark only on navy | — |
+| Welcome, success, waiting or empty moment | Mascot (Lex): Pose=Hi welcome / tips / empty, Celebrate success, Thinking loading / hints | one per screen; mobile 96–160 wide, desktop panels 200 |
 | **Desktop** app navigation | Sidebar (Active = section), left edge, height Fill | 280 wide |
 | **Mobile** app navigation | Tab bar (Active = section), pinned to the bottom; icons are built in | 390 wide |
 | **Mobile** header | Top bar: Type=Brand on tab roots, Type=Back on nested screens | — |
@@ -63,7 +64,9 @@ Section mapping for Sidebar / Tab bar Active: Home → Home; scenarios, assessme
 
 Cards and panels are not components: build them as auto layout frames — `surface/card` + stroke `border/default` (`stroke/default`) + `radius/lg` + padding `space/24` (desktop) or `space/20` (mobile). Navy panels (one per screen at most: recommended card, receipt): `surface/brand`, no stroke, text `text/on-brand`, eyebrow `text/on-brand-accent`.
 
-Visual style (v1.1): clean and light. White page, hairline gray borders, navy for primary actions and selection, a light navy tint (`surface/selected`) behind the selected option, sans-serif headings, gold only on the logo mark, avatar and progress. No dark hero blocks on mobile auth and onboarding: the header is a white Logo bar with a bottom border.
+Visual style (v1.2): clean and light. White page, hairline gray borders, navy for primary actions and selection, a light navy tint (`surface/selected`) behind the selected option, sans-serif headings, gold only on the logo tie, avatar and progress. No dark hero blocks anywhere: mobile auth and onboarding use a white Logo bar with a bottom border; desktop auth and onboarding use a `surface/subtle` panel on the left (Logo On light, Overline in `text/accent`, H1, body, optional preview card, Lex at the bottom right). The desktop Sidebar is white with a right border.
+
+Mascot rules: Lex is never on `surface/brand`, never recolored or cropped, at most one per screen. Use Celebrate on Account created and Payment success, Hi on Quick tour and welcome panels, Thinking on waiting, coming-soon and password-recovery screens.
 
 ## Color roles (Theme)
 
@@ -94,7 +97,7 @@ Radii: `radius/md` 14 controls, `radius/lg` 20 cards, `radius/full` pills, `radi
 | Navigation | Sidebar left | Top bar top + Tab bar bottom (in-app); none on auth/onboarding |
 | Page padding | `layout/page-margin` (48) | `layout/page-margin` (20) |
 | Gaps between blocks | `layout/section-gap` (24) | `layout/section-gap` (20) |
-| Auth / onboarding | navy hero panel left, form right | white Logo header with bottom border, form below, actions pinned to the bottom |
+| Auth / onboarding | `surface/subtle` panel left with Logo, copy and Lex; form right | white Logo header with bottom border, form below, actions pinned to the bottom |
 | Stat cards | row of 3–4, Fill | 2-column wrap |
 | Buttons | hug in headers | Fill width in forms and footers |
 

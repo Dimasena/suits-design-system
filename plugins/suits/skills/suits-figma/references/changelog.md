@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.2.0 — 2026-12-07
+
+New brand: Lapels logo and Lex the owl. Every screen restyled.
+
+- Logo: the gold "S" square is replaced by the Lapels mark (navy jacket, white shirt, gold tie). On light is now the default variant.
+- New component Mascot (Lex the owl), Pose = Hi / Celebrate / Thinking, with usage rules (one per screen, never on navy, sizes).
+- Desktop: auth and onboarding hero panels are light (`surface/subtle`) with Lex; the Sidebar, Nav item and Profile chip are white with Navigation/* icons (Nav item gets an Icon instance-swap property); all 25 desktop screens moved from the old Briefwise tokens and Playfair Display to Theme variables and Inter.
+- Copy: the remaining courtroom wording (roleplays, scenarios, coaching, practice areas) is rewritten for LSAT, bar exam and MPRE prep on desktop, mobile and the Key screens templates.
+- Mobile: Lex on Account created, Payment success, Quick tour and LSAT Prep; Exam date footer pinned; Account settings uses Top bar Back and the Tab bar.
+- Mobile flow page regenerated from Main (light and dark copies); FigJam flowchart images refreshed.
+
 ## 1.1.0 — 2026-12-07
 
 New skill and flow rules, plus a lighter visual style.
