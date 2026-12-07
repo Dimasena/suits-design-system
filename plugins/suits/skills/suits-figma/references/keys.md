@@ -12,6 +12,8 @@ How to insert:
 |---|---|---|
 | Logo | `151:10` | `d79463f207e4f08dcbbdb8e0e7105f45f7029c51` |
 | Mascot | `278:91` | `4a99a74647adabe3795e8c8260a2621659e258ff` |
+| Heading (flow annotation) | `296:135` | `cf5fc6387a88f0cc60f5014f7e01a7ed3820d9e5` |
+| Note (flow annotation) | `296:136` | `43a56162a0a7655353eac0c873c94d3f4396cedf` (component) |
 | Button | `152:146` | `e8668e68e67f86142071e3c83b6027301301d5cb` |
 | Input | `153:62` | `9e57f6ceec93fe2e45da4dc379fe48559ea84e38` |
 | Segmented control | `155:17` | `176927fbe721069b0d1baf827a2b8ae5036021ae` |
@@ -65,6 +67,31 @@ Lex the owl. Welcome, success, waiting and empty moments. One per screen, never 
 | Pose=Hi | `2e53c878985c955a4381fe491dd44e473f19f439` |
 | Pose=Celebrate | `985420a029b580b2685aa7b7c85f11ac2283b93f` |
 | Pose=Thinking | `083f5098844fab7fc2f4ba92ba7efadb6ff8dc32` |
+
+## Heading (flow annotation)
+
+Flow pages only. Size=XL section header, L lane title (390 wide), M screen label (480 wide, Title + When line).
+
+| Property | Type | Values / default |
+|---|---|---|
+| Size | VARIANT | XL / L / M |
+| Title | TEXT | "A1 · Screen name" |
+| Subtitle | TEXT | "When: …" (XL: description; L: not shown) |
+
+| Variant | Key |
+|---|---|
+| Size=XL | `0b0d93a5d28b212b6c5ae8a1a171283350aea610` |
+| Size=L | `fad63479b671803e60d05ef2356f3a30348a25b9` |
+| Size=M | `e3c180cf1b2fced832ba95b319bf19fe3530e0ad` |
+
+## Note (flow annotation)
+
+Note under a screen on a flow page, 320 wide. Single component, key `43a56162a0a7655353eac0c873c94d3f4396cedf`.
+
+| Property | Type | Values / default |
+|---|---|---|
+| Label | TEXT | "Note" (or "Fixed") |
+| Text | TEXT | what matters and why |
 
 ## Button
 

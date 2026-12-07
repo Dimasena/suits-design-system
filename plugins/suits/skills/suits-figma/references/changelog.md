@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.3.0 — 2026-12-07
+
+Flow page matches the "From idea to layout" lesson.
+
+- Arrows on Mobile flow are now clones of the FigJam arrow pasted on `_service`, attached to the screens (37), instead of vector lines with separate label frames.
+- New annotation components on page Flow annotations: Heading (Size = XL / L / M) and Note. Section header, lane titles, screen labels and notes use them.
+- Section renamed "Suits mobile — flows"; lane titles one screen wide; screen labels 18 px above the screen.
+- arrows.md: exact endpoint positions for vertical arrows and tags; vector arrows are only a fallback.
+
 ## 1.2.0 — 2026-12-07
 
 New brand: Lapels logo and Lex the owl. Every screen restyled.

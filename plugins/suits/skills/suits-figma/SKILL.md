@@ -1,6 +1,6 @@
 ---
 name: suits-figma
-description: "v1.2.0 — Building Figma layouts on the Suits design system (LSAT and bar exam prep, navy on white, Inter, Lapels logo, Lex the owl mascot): component catalog, tokens, sizes, desktop and mobile rules, plus laying out a feature flow as a section with lanes, screen codes, labels, notes and arrows from a FigJam flowchart. Use when building any Suits screen, form, onboarding step, dashboard, card, list, settings, checkout, modal or mobile layout; when choosing a component, color, spacing, text style, icon or size; when laying out a flow, section or scenario by brief; when reviewing a Suits mockup. Triggers: Suits, дизайн-система Suits, собери экран, макет, мобильная версия, флоу, секция, сценарий по брифу, компонент, токен, Figma layout."
+description: "v1.3.0 — Building Figma layouts on the Suits design system (LSAT and bar exam prep, navy on white, Inter, Lapels logo, Lex the owl mascot): component catalog, tokens, sizes, desktop and mobile rules, plus laying out a feature flow as a section with lanes, screen codes, labels, notes and arrows from a FigJam flowchart. Use when building any Suits screen, form, onboarding step, dashboard, card, list, settings, checkout, modal or mobile layout; when choosing a component, color, spacing, text style, icon or size; when laying out a flow, section or scenario by brief; when reviewing a Suits mockup. Triggers: Suits, дизайн-система Suits, собери экран, макет, мобильная версия, флоу, секция, сценарий по брифу, компонент, токен, Figma layout."
 ---
 
 # Suits design system — how to build layouts
@@ -125,20 +125,22 @@ Don't build a missing component out of frames. Say what's missing and suggest th
 
 ## Flow layout: section, lanes, arrows
 
+Annotation components (page **Flow annotations**, keys in keys.md): Heading (Size = XL / L / M, properties Title and Subtitle) and Note (Label, Text). Use them for every header, lane title, screen label and note; never hand-made text layers. They are flow-page only, never inside a product screen.
+
 Before building a flow, read the feature brief (`features/<feature>/brief.md`) and the FigJam flowchart (`get_figjam`). If either is missing, ask for the brainstorm skill (`suits-brainstorm`) to be run first; do not build from the feature name alone. Screen codes (lane letter + step, e.g. A2) are the shared key across brief, flowchart and Figma.
 
 1. One feature = one section in the product file (Suits mobile: page **Mobile flow**). Read top to bottom by lane, left to right by step, in flowchart order.
 2. Lanes go top to bottom; one flowchart lane = one row of screens, no wrapping.
 3. A branch gets its own row under the screen it starts from; its first screen sits in the next column, not at the end of the main row.
 4. The next lane starts under the last row of the previous lane.
-5. Section header: Heading at x 100, y 40, with one description line under it.
-6. Lane title "letter · name" (A · Sign up and onboarding), 190 px above the lane's first screen, one screen wide.
-7. Screen label "code · name" plus "When: <user action in their words>", above the screen, width 480.
-8. Note: one short line on what matters on the screen and why (a rule, limit or behaviour), 32 px under the screen, width 320; several notes stack with a 12 px step. Open questions never go on screens: keep them in the brief (and one "Open questions" block in the section header area).
+5. Section header: Heading Size=XL ("<Area> — flows", e.g. "Suits mobile — flows") at x 100, y 40, description in its Subtitle. The section itself has the same name.
+6. Lane title: Heading Size=L, "letter · name" (A · Sign up and onboarding), 190 px above the lane's first screen, one screen wide (390).
+7. Screen label: Heading Size=M, Title "code · name", Subtitle "When: <user action in their words>", width 480, bottom edge 18 px above the Dark screen.
+8. Note: the Note component (Label "Note", or "Fixed" for a resolved review point), one short line on what matters on the screen and why (a rule, limit or behaviour), 32 px under the screen, width 320; several notes stack with a 12 px step. Open questions never go on screens: keep them in the brief (and one "Open questions" block in the section header area).
 9. Frame name `<Area> / <code> · <name> · <theme>` (Sign up / A4 · Verify email · Dark).
 10. Same data on every screen of the flow: same user, exam, prices ($59.00, −$17.70, $41.30). Placeholder text is an error.
 11. Two themes: each screen is a pair, Dark on the left, Light on the right, same y. The Light copy is a clone with Theme=Light, never rebuilt.
 12. Grid: phone 390 × 844, Light copy at x + 415, column step 1100, row step = tallest screen in the row + 600. Desktop 1440 × 1024, Light at x + 1520, column step 3400, row step 1700.
-13. Layout first, arrows second (references/arrows.md): one arrow per flowchart transition, same label, straight, weight 4, arrowhead at the end only, `text/accent` color, never through a screen, named `Arrow · <label>`.
+13. Layout first, arrows second (references/arrows.md): clones of the FigJam arrow on `_service`, attached to the screens, one per flowchart transition, same label, straight, weight 4, arrowhead at the end only, `text/accent` color, never through a screen, named `Arrow · <label>`.
 14. Adding or removing a screen: renumber codes along the path without gaps and fix labels, When lines and arrows. Reattach arrows before deleting a screen.
 15. Before handing off, screenshot the section and check: no arrow crosses a screen, no overlapping labels, every flowchart node is in the section.

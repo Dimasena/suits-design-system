@@ -21,9 +21,22 @@ a.text.characters = label;
 a.name = `Arrow · ${label}`;
 ```
 
-## Fallback used in Suits today: vector arrows
+Suits today: `_service` (page id `292:5502`) holds two pasted FigJam arrows; clone `292:5503` ("Arrow · No"). All 37 arrows on Mobile flow are such clones.
 
-While `_service` has no pasted arrow, draw a vector with an arrowhead on the last vertex and a separate label frame:
+Straight connectors snap their magnets to CENTER. That is fine for side-by-side screens. For vertical arrows and arrows to "Go to" / "From" tags set exact points instead, so the line does not run through the note under a Dark screen:
+
+```js
+// down from a Dark screen to the screen below, 28 px from its right edge
+const x = from.x + from.width - 28;
+a.connectorStart = { endpointNodeId: from.id, position: { x: x - from.x, y: from.height } };
+a.connectorEnd   = { endpointNodeId: to.id,   position: { x: x - to.x,   y: 0 } };
+```
+
+Keep "Go to" tags about 230 px right of the screen (or 200 px below it) so the label fits on the line.
+
+## Fallback: vector arrows
+
+Only if `_service` has no pasted arrow, draw a vector with an arrowhead on the last vertex and a separate label frame:
 
 ```js
 const v = figma.createVector();
