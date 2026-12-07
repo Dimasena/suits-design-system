@@ -1,11 +1,11 @@
 ---
 name: suits-figma
-description: "v1.0.0 — Building Figma layouts on the Suits design system (legal ed-tech, navy/gold/cream, Playfair Display + Inter): component catalog, tokens, sizes, desktop and mobile rules. Use when building any Suits screen, form, onboarding step, dashboard, card, list, settings, checkout, modal or mobile layout in the Suits Figma file or a file that uses its library; when choosing a component, color, spacing, text style, icon or size; when adapting a desktop screen to mobile; when reviewing a Suits mockup for consistency. Triggers: Suits, дизайн-система Suits, собери экран, макет, мобильная версия, компонент, токен, Figma layout."
+description: "v1.1.0 — Building Figma layouts on the Suits design system (LSAT and bar exam prep, navy on white, Inter, gold logo accent): component catalog, tokens, sizes, desktop and mobile rules, plus laying out a feature flow as a section with lanes, screen codes, labels, notes and arrows from a FigJam flowchart. Use when building any Suits screen, form, onboarding step, dashboard, card, list, settings, checkout, modal or mobile layout; when choosing a component, color, spacing, text style, icon or size; when laying out a flow, section or scenario by brief; when reviewing a Suits mockup. Triggers: Suits, дизайн-система Suits, собери экран, макет, мобильная версия, флоу, секция, сценарий по брифу, компонент, токен, Figma layout."
 ---
 
 # Suits design system — how to build layouts
 
-Source file: **UI-UX**, fileKey `X5edmJw6NnG64psO3ee7s7`. Components, variables, styles and icons all live in this one file (one page per component, foundations on Colors / Typography / Spacing & Radius / Effects / Icons). Product screens are on the **Main** page: desktop 1440 and mobile 390 sections.
+Source file: **UI-UX**, fileKey `X5edmJw6NnG64psO3ee7s7`. Components, variables, styles and icons all live in this one file (one page per component, foundations on Colors / Typography / Spacing & Radius / Effects / Icons). Product screens are on the **Main** page: desktop 1440 and mobile 390 sections. The mobile feature flow lives on the **Mobile flow** page (lanes A–E, dark/light pairs, arrows); the arrow to clone lives on `_service`.
 
 ## How the skill is organized
 
@@ -14,6 +14,7 @@ Source file: **UI-UX**, fileKey `X5edmJw6NnG64psO3ee7s7`. Components, variables,
 | references/keys.md | every component: node id, set key, variant keys, properties | writing a build script, picking a variant |
 | references/tokens.md | collections, modes, all variables with values and keys, text and effect styles | binding colors, spacing, radius, sizes, text |
 | references/icons.md | icon names, ids, keys, typical use | you need an icon |
+| references/arrows.md | how to clone and wire flow arrows, arrow rules | laying out a flow section |
 | references/changelog.md | version history | releasing a new version |
 
 ## Hard rules
@@ -52,25 +53,27 @@ Source file: **UI-UX**, fileKey `X5edmJw6NnG64psO3ee7s7`. Components, variables,
 | List of past sessions | Session row (Last=True on the final row) | inside a card |
 | "or continue with" / group separator | Divider (With label True / False) | Fill width |
 | User initials | Avatar S (40) or L (96) | — |
-| Brand | Logo: On dark on navy, On light on cream/white | — |
+| Brand | Logo: On dark on navy, On light on white | — |
 | **Desktop** app navigation | Sidebar (Active = section), left edge, height Fill | 280 wide |
-| **Mobile** app navigation | Tab bar (Active = section), pinned to the bottom | 390 wide |
+| **Mobile** app navigation | Tab bar (Active = section), pinned to the bottom; icons are built in | 390 wide |
 | **Mobile** header | Top bar: Type=Brand on tab roots, Type=Back on nested screens | — |
 | Signed-in user in Sidebar | Profile chip (inside Sidebar already) | — |
 
 Section mapping for Sidebar / Tab bar Active: Home → Home; scenarios, assessment, voice attestation → Practice; results → Progress; LSAT Prep → Library; profile, settings, plans, checkout → Profile.
 
-Cards and panels are not components: build them as auto layout frames — `surface/card` + stroke `border/default` (`stroke/default`) + `radius/lg` + padding `space/24` (desktop) or `space/20` (mobile). Navy panels: `surface/brand`, no stroke, text `text/on-brand`, eyebrow `text/on-brand-accent`.
+Cards and panels are not components: build them as auto layout frames — `surface/card` + stroke `border/default` (`stroke/default`) + `radius/lg` + padding `space/24` (desktop) or `space/20` (mobile). Navy panels (one per screen at most: recommended card, receipt): `surface/brand`, no stroke, text `text/on-brand`, eyebrow `text/on-brand-accent`.
+
+Visual style (v1.1): clean and light. White page, hairline gray borders, navy for primary actions and selection, a light navy tint (`surface/selected`) behind the selected option, sans-serif headings, gold only on the logo mark, avatar and progress. No dark hero blocks on mobile auth and onboarding: the header is a white Logo bar with a bottom border.
 
 ## Color roles (Theme)
 
-- Text: `text/primary` main, `text/secondary` meta, `text/accent` gold links on light, `text/on-brand` on navy, `text/on-brand-accent` gold on navy, `text/success` / `text/error` for deltas and messages.
-- Surfaces: `surface/page` screen bg, `surface/card` cards and inputs, `surface/subtle` tracks, `surface/selected` selected cards, `surface/brand` navy panels, `surface/brand-raised` active items on navy.
-- Gold text (`gold/500`) on cream fails contrast (2.4:1): on light surfaces gold text is always `text/accent`.
+- Text: `text/primary` main, `text/secondary` gray meta, `text/accent` navy links on light (gold on dark), `text/on-brand` on navy, `text/on-brand-accent` gold on navy, `text/success` / `text/error` for deltas and messages.
+- Surfaces: `surface/page` white screen bg, `surface/card` cards and inputs, `surface/subtle` navy-tinted tracks, `surface/selected` selected cards (light navy tint), `surface/brand` navy panels, `surface/brand-raised` active items on navy.
+- Gold text on white fails contrast: never put gold text on light surfaces; links use `text/accent` (navy).
 
 ## Typography
 
-9 styles: Display, Heading/H1, Heading/H2 (Playfair Display, Platform-bound sizes), Title, Body/L, Body/M, Label, Caption, Overline (Inter). Screen title = H1. Card/form title = H2. Card section title = Title. Buttons, list titles = Label. Meta = Caption or Body/M. Eyebrow above a title = Overline.
+9 styles, all Inter: Display (Bold), Heading/H1, Heading/H2 (Semi Bold, −2% tracking, Platform-bound sizes), Title, Body/L, Body/M, Label, Caption, Overline. Screen title = H1. Card/form title = H2. Card section title = Title. Buttons, list titles = Label. Meta = Caption or Body/M. Eyebrow above a title = Overline.
 
 ## Sizes
 
@@ -91,7 +94,7 @@ Radii: `radius/md` 14 controls, `radius/lg` 20 cards, `radius/full` pills, `radi
 | Navigation | Sidebar left | Top bar top + Tab bar bottom (in-app); none on auth/onboarding |
 | Page padding | `layout/page-margin` (48) | `layout/page-margin` (20) |
 | Gaps between blocks | `layout/section-gap` (24) | `layout/section-gap` (20) |
-| Auth / onboarding | navy hero panel left, form right | navy hero block on top, form below |
+| Auth / onboarding | navy hero panel left, form right | white Logo header with bottom border, form below, actions pinned to the bottom |
 | Stat cards | row of 3–4, Fill | 2-column wrap |
 | Buttons | hug in headers | Fill width in forms and footers |
 
@@ -114,4 +117,25 @@ Don't build a missing component out of frames. Say what's missing and suggest th
 1. Read the rules and catalog here; open keys.md for the components you need.
 2. Inspect the target file: existing screens, the page, the right section (desktop or mobile).
 3. Build top-down: root frame with Theme/Platform modes → layout containers → component instances → text with styles.
-4. Screenshot and check before handing off: no detached instances, no raw colors or numbers, all text styled, one control size per row, nothing clipped, mobile nav pinned.
+4. Wire the prototype: the main button of each screen navigates to the next screen of the flow (Smart animate, ease out, 300 ms); Top bar Back uses Back. Button hover is already in the component.
+5. Screenshot and check before handing off: no detached instances, no raw colors or numbers, all text styled, one control size per row, nothing clipped, mobile nav pinned.
+
+## Flow layout: section, lanes, arrows
+
+Before building a flow, read the feature brief (`features/<feature>/brief.md`) and the FigJam flowchart (`get_figjam`). If either is missing, ask for the brainstorm skill (`suits-brainstorm`) to be run first; do not build from the feature name alone. Screen codes (lane letter + step, e.g. A2) are the shared key across brief, flowchart and Figma.
+
+1. One feature = one section in the product file (Suits mobile: page **Mobile flow**). Read top to bottom by lane, left to right by step, in flowchart order.
+2. Lanes go top to bottom; one flowchart lane = one row of screens, no wrapping.
+3. A branch gets its own row under the screen it starts from; its first screen sits in the next column, not at the end of the main row.
+4. The next lane starts under the last row of the previous lane.
+5. Section header: Heading at x 100, y 40, with one description line under it.
+6. Lane title "letter · name" (A · Sign up and onboarding), 190 px above the lane's first screen, one screen wide.
+7. Screen label "code · name" plus "When: <user action in their words>", above the screen, width 480.
+8. Note: one short line on what matters on the screen and why (a rule, limit or behaviour), 32 px under the screen, width 320; several notes stack with a 12 px step. Open questions never go on screens: keep them in the brief (and one "Open questions" block in the section header area).
+9. Frame name `<Area> / <code> · <name> · <theme>` (Sign up / A4 · Verify email · Dark).
+10. Same data on every screen of the flow: same user, exam, prices ($59.00, −$17.70, $41.30). Placeholder text is an error.
+11. Two themes: each screen is a pair, Dark on the left, Light on the right, same y. The Light copy is a clone with Theme=Light, never rebuilt.
+12. Grid: phone 390 × 844, Light copy at x + 415, column step 1100, row step = tallest screen in the row + 600. Desktop 1440 × 1024, Light at x + 1520, column step 3400, row step 1700.
+13. Layout first, arrows second (references/arrows.md): one arrow per flowchart transition, same label, straight, weight 4, arrowhead at the end only, `text/accent` color, never through a screen, named `Arrow · <label>`.
+14. Adding or removing a screen: renumber codes along the path without gaps and fix labels, When lines and arrows. Reattach arrows before deleting a screen.
+15. Before handing off, screenshot the section and check: no arrow crosses a screen, no overlapping labels, every flowchart node is in the section.

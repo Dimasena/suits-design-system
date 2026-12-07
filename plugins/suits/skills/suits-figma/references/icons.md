@@ -2,7 +2,7 @@
 
 One pack, one style: outline, 1.5 px stroke, round caps and joins, 24×24 frame with a 20×20 live area, vectors flattened. Icons live on the **Icons** page of the design system file (`X5edmJw6NnG64psO3ee7s7`).
 
-- Names follow `Category/Name`. Categories: Actions, Arrows, Status, Communication, Brand.
+- Names follow `Category/Name`. Categories: Actions, Arrows, Status, Communication, Brand, Navigation.
 - The single child layer is `Vector`; its fill is bound to `icon/default`. Recolor only with another `icon/*` or `text/*` token (buttons and badges do this for you).
 - `Brand/Google` keeps Google brand colors and is never recolored.
 - Prefer component icon properties (Button → Icon left / Icon right, Badge → Icon) over loose icon instances.
@@ -23,3 +23,8 @@ One pack, one style: outline, 1.5 px stroke, round caps and joins, 24×24 frame 
 | Status/Lock | `150:83` | `73bdefec45c25495f0f2454718aaa9fdb01e191d` | Locked content, secure checkout |
 | Communication/Mail | `150:75` | `6f6194fd8fab712786aab4a5a21f2b0f1b0d54a0` | Email, verify email |
 | Brand/Google | `150:89` | `99e0f093d230adb38eaeaf6897c389d7911d9ec4` | Continue with Google (Button Secondary, Icon left) |
+| Navigation/Home | `264:31` | `18ae5bec09881bc61d78671b72d13c0afdc1b694` | Tab bar: Home |
+| Navigation/Practice | `264:37` | `33eb89f60e0100f08c8ec14b6d064df075577f45` | Tab bar: Practice |
+| Navigation/Progress | `264:43` | `563da8c26f264f967c737a2b9e606ce2b68da782` | Tab bar: Progress |
+| Navigation/Library | `264:49` | `2276849cd9f02d2dee64d78ee46796ec1335e757` | Tab bar: Library |
+| Navigation/Profile | `264:55` | `b0f580f340d162355587315c4a7ae6c4c6416112` | Tab bar: Profile |

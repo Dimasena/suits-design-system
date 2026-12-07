@@ -40,7 +40,7 @@ How to insert:
 
 ## Logo
 
-Gold mark + Playfair wordmark. On dark for sidebar and navy hero panels, On light for cream/white surfaces.
+Gold mark + Inter wordmark. On dark for sidebar and navy hero panels, On light for cream/white surfaces.
 
 | Property | Type | Values / default |
 |---|---|---|
@@ -317,7 +317,7 @@ Exposed nested instances: `step-1` … `step-N` → property `State` (Done / Tod
 
 ## Stat card
 
-KPI card: label, big Playfair value, colored delta. Rows of 3–4 on desktop, 2-column grid on mobile.
+KPI card: label, big Inter Semi Bold value, colored delta. Rows of 3–4 on desktop, 2-column grid on mobile.
 
 | Property | Type | Values / default |
 |---|---|---|
@@ -428,7 +428,7 @@ Exposed nested instances: `avatar` (Brand) → Initials; `action` (Back) → But
 
 ## Tab bar (mobile)
 
-Mobile bottom navigation with the same 5 sections as Sidebar. 390 wide, pinned to the bottom of the screen.
+Mobile bottom navigation with the same 5 sections as Sidebar. 390 wide, pinned to the bottom of the screen. White bar (`surface/card`) with a 1 px top border; each tab shows a Navigation/* icon above a Caption label. Active tab: icon `action/primary`, label `text/primary`; others: `icon/muted`, `text/secondary`. Icons are already set per tab in every variant.
 
 | Property | Type | Values / default |
 |---|---|---|
@@ -448,4 +448,4 @@ Mobile bottom navigation with the same 5 sections as Sidebar. 390 wide, pinned t
 |---|---|
 | _Segment item | Selected=True `4ba4509449ea8d32ee164d44bfa3674c7ab96abe` · Selected=False `98872ae6563420e0519e37fab9933380af09344e` |
 | _Step segment | State=Done `e7c77c770873e164046410231261c6612bc1342b` · State=Todo `f255b8ba7a7ae222c7a8f3dab7b4a4f751096216` |
-| _Tab item | State=Default `89487da2a270501ef29cce255017ead6a6d5dcf1` · State=Active `8da8e359cfc4cc3bb8b16313f6383cf82bf7433e` |
+| _Tab item (properties: Icon INSTANCE_SWAP `Icon#264:0`, Label TEXT, State) | State=Default `89487da2a270501ef29cce255017ead6a6d5dcf1` · State=Active `8da8e359cfc4cc3bb8b16313f6383cf82bf7433e` |

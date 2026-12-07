@@ -36,6 +36,12 @@ Collection id `VariableCollectionId:149:2` · key `f569b87d20ddf49fdd4ae9ae8d778
 | `red/300` | #F2A19A | `48a230216eeace70137ccab71930e94337e3d058` |
 | `red/100` | #FBEAE8 | `73fd7e0acb052434077cb3acd6d78117b58db163` |
 | `red/900` | #4A1C18 | `72bd43f4b409f93c2dc781ba9cfff589b722a029` |
+| `gold/400` | #E2B04F | `bdb63e646c117087a6b8f57ae18aed5bc39e9bc7` |
+| `navy/50` | #F5F7FB | `f7e49a7a6b77cc2d591b067d21bba5dcefe9373d` |
+| `navy/100` | #E8EDF7 | `e7cb0e8870c600e69d2c5b1ec4d4ec5a56a85888` |
+| `gray/200` | #E5E8EF | `59b15bd8413f58c301bf89d8a334edfbb84c9625` |
+| `gray/300` | #CBD1DC | `58572cf4f3cd3dac7ee277040f34f71af91b8927` |
+| `gray/500` | #5E6779 | `c903c19260d507f82734cfa02e4787d100a8875a` |
 
 ## Theme
 
@@ -44,32 +50,32 @@ Collection id `VariableCollectionId:149:31` · key `bd3fa8cca0074b2168ed1f2687a6
 | Name | Light | Dark | Scopes | Description | Key |
 |---|---|---|---|---|---|
 | `text/primary` | → navy/800 | → cream/50 | TEXT_FILL | Main text, headings and values on surface/page and surface/card | `b29022abbb98cc9068e2c20f53666df1a6be7d37` |
-| `text/secondary` | → slate/500 | → slate/300 | TEXT_FILL | Subtitles, meta, field labels, placeholder | `f6f01d07c96f5dfca8bd45b1d7e21b255e34868a` |
-| `text/accent` | → gold/700 | → gold/500 | TEXT_FILL | Gold text on light surfaces: links (Log in), eyebrow labels, Skip for now. 4.75:1 on cream | `d6217ce5c2ab845af78d3a4cce5359e25370901a` |
+| `text/secondary` | → gray/500 | → slate/300 | TEXT_FILL | Subtitles, meta, field labels, placeholder. Gray on light, slate on dark | `f6f01d07c96f5dfca8bd45b1d7e21b255e34868a` |
+| `text/accent` | → navy/500 | → gold/500 | TEXT_FILL | Links (Log in), Skip for now, step labels. Navy/500 on light, gold on dark | `d6217ce5c2ab845af78d3a4cce5359e25370901a` |
 | `text/on-brand` | → white | → white | TEXT_FILL | Text on navy surfaces: sidebar, hero panels, brand cards | `b008b6159de702c2f949b245cc9caff448d5217f` |
-| `text/on-brand-accent` | → gold/500 | → gold/500 | TEXT_FILL | Gold eyebrow text on navy surfaces (RECOMMENDED FOR YOU). 6.5:1 on navy/900 | `136c902e71ddcd7ee88d01573ef7d0d7e6985624` |
+| `text/on-brand-accent` | → gold/400 | → gold/400 | TEXT_FILL | Gold eyebrow text on navy cards (RECOMMENDED FOR YOU) | `136c902e71ddcd7ee88d01573ef7d0d7e6985624` |
 | `text/on-primary` | → white | → navy/900 | TEXT_FILL | Label on action/primary buttons | `f05a228d5486f8f3f5b9ee52a0b5693ef63abc21` |
 | `text/on-accent` | → navy/900 | → navy/900 | TEXT_FILL | Label on gold buttons, logo mark letter, avatar initials | `16150491ac7a49e10042a584ae544e76f2cfb6f6` |
 | `text/success` | → green/700 | → green/300 | TEXT_FILL | Positive deltas: +6 vs last week, On track | `899d1c1df71c9a5178a73a1f73d981d84da1ad38` |
 | `text/error` | → red/600 | → red/300 | TEXT_FILL | Field error message, negative deltas | `0806f419ec54a299cce3a9ffd00604f4917b58eb` |
-| `surface/page` | → cream/50 | → navy/950 | FRAME_FILL, SHAPE_FILL | Page background of every screen | `71974a053df5fcf997a7008879bfd38aebf1fdcb` |
+| `surface/page` | → white | → navy/950 | FRAME_FILL, SHAPE_FILL | Page background. White on light, deep navy on dark | `71974a053df5fcf997a7008879bfd38aebf1fdcb` |
 | `surface/card` | → white | → navy/850 | FRAME_FILL, SHAPE_FILL | Cards, inputs, option cards, secondary buttons | `cd35f948bfefee6e083d6997fdc1282ac9f3eb1b` |
-| `surface/subtle` | → cream/100 | → navy/750 | FRAME_FILL, SHAPE_FILL | Segmented control track, progress track, pending step | `ca4e3ac1711ad46c1d9940657734e488595a5ce5` |
-| `surface/selected` | → gold/200 | → gold/900 | FRAME_FILL, SHAPE_FILL | Selected option card, gold badge, avatar on light | `ed613a98b723e6030eb3f4fc3d222554ff4536e7` |
-| `surface/brand` | → navy/900 | → navy/900 | FRAME_FILL, SHAPE_FILL | Sidebar, auth hero panel, recommended card. Stays navy in both themes | `97e9ad5d2ff13efa75d5c6237c383f18af04cea6` |
+| `surface/subtle` | → navy/50 | → navy/750 | FRAME_FILL, SHAPE_FILL | Soft navy tint: muted panels, segmented control track, progress track | `ca4e3ac1711ad46c1d9940657734e488595a5ce5` |
+| `surface/selected` | → navy/100 | → gold/900 | FRAME_FILL, SHAPE_FILL | Selected option card and chip background, light navy tint | `ed613a98b723e6030eb3f4fc3d222554ff4536e7` |
+| `surface/brand` | → navy/900 | → navy/900 | FRAME_FILL, SHAPE_FILL | Recommended card, receipt, sidebar. Stays navy in both themes | `97e9ad5d2ff13efa75d5c6237c383f18af04cea6` |
 | `surface/brand-raised` | → navy/700 | → navy/700 | FRAME_FILL, SHAPE_FILL | Active nav item, profile chip and dark badges on surface/brand | `03d0f50f8fb4ad29b492948c0c9354b5fef318af` |
-| `border/default` | → cream/200 | → navy/750 | STROKE_COLOR | Card, input and option outlines; dividers | `221eb3f494fd11cb38ce3f3d2bab0cb811c40acf` |
-| `border/strong` | → cream/300 | → slate/500 | STROKE_COLOR | Hover outline of controls, unchecked radio/checkbox | `17f95770b82a724de482bcfd7a2f93202bf7969d` |
-| `border/selected` | → navy/900 | → gold/500 | STROKE_COLOR | Selected option card and chip; focused input | `618e65eb8894a73fc3146102778108ed5531f331` |
+| `border/default` | → gray/200 | → navy/750 | STROKE_COLOR | Hairline borders on cards, inputs, top bar and tab bar; dividers | `221eb3f494fd11cb38ce3f3d2bab0cb811c40acf` |
+| `border/strong` | → gray/300 | → slate/500 | STROKE_COLOR | Stronger borders: hover outline, unselected radio and checkbox | `17f95770b82a724de482bcfd7a2f93202bf7969d` |
+| `border/selected` | → navy/900 | → gold/500 | STROKE_COLOR | Selected option card, focused input. Navy on light, gold on dark | `618e65eb8894a73fc3146102778108ed5531f331` |
 | `border/error` | → red/600 | → red/300 | STROKE_COLOR | Input in error state | `215fc91737537922d0bc559431da55a5bcee3a66` |
 | `action/primary` | → navy/900 | → cream/50 | FRAME_FILL, SHAPE_FILL | Primary button fill (one main action per screen), selected chip, checked control | `4ff756f3e07c02d354362a6b846d007b1adb9add` |
 | `action/primary-hover` | → navy/700 | → white | FRAME_FILL, SHAPE_FILL | Primary button hover | `ee47f700ea1c01b09b07e660e9656387e8fb86f9` |
-| `action/accent` | → gold/500 | → gold/500 | FRAME_FILL, SHAPE_FILL | Gold button fill (main action on navy surfaces), progress fill, logo mark, nav dot | `6f716bd1828c431fcf853dcc19d2afe1877b3d5f` |
-| `action/accent-hover` | → gold/600 | → gold/600 | FRAME_FILL, SHAPE_FILL | Gold button hover | `984f44782f3c50412750088cc12ce0b5b55378d9` |
+| `action/accent` | → gold/400 | → gold/400 | FRAME_FILL, SHAPE_FILL | Gold logo mark, avatar, step progress fill, accent buttons on navy | `6f716bd1828c431fcf853dcc19d2afe1877b3d5f` |
+| `action/accent-hover` | → gold/500 | → gold/500 | FRAME_FILL, SHAPE_FILL | Gold button hover | `984f44782f3c50412750088cc12ce0b5b55378d9` |
 | `status/success-bg` | → green/100 | → green/900 | FRAME_FILL, SHAPE_FILL | Success badge (Score 85) background | `ced2dfde818b2d65ae62ddcb6d354c4e9a77626f` |
 | `status/error-bg` | → red/100 | → red/900 | FRAME_FILL, SHAPE_FILL | Error badge background | `a9a083cec78098f10e97f3ff8b53724af97e5d4a` |
 | `icon/default` | → navy/800 | → cream/50 | SHAPE_FILL, STROKE_COLOR | Icons on light surfaces | `876944fd5a4cb60a3d7be2dd26c6fd8b0bd2eab5` |
-| `icon/muted` | → slate/500 | → slate/300 | SHAPE_FILL, STROKE_COLOR | Secondary icons, trailing chevrons | `db5525a19700c7e8af77d273a6fb0217783cef43` |
+| `icon/muted` | → gray/500 | → slate/300 | SHAPE_FILL, STROKE_COLOR | Inactive tab icons, secondary icons, trailing chevrons | `db5525a19700c7e8af77d273a6fb0217783cef43` |
 | `icon/on-brand` | → white | → white | SHAPE_FILL, STROKE_COLOR | Icons on navy surfaces and primary buttons | `5acf20dd76259452d4b46200e9a1e16f876b82a0` |
 
 ## Layout
@@ -124,9 +130,9 @@ Apply with `await text.setTextStyleIdAsync(id)` (local) or `figma.importStyleByK
 
 | Style | Font | Size / line height | Letter spacing | Use | Key |
 |---|---|---|---|---|---|
-| Display | Playfair Display Medium | 56/64 desktop · 36/44 mobile | 0% | Auth and onboarding hero headline (Prepare to win the room.) | `abacf31d682047621c1b8830fead1ddf620d2d58` |
-| Heading/H1 | Playfair Display Medium | 36/44 · 28/36 | 0% | Screen title (Good morning, Alex), big metric values in stat cards | `1a34ee7966e24a2f9af8ea7d5ce03b061c76f5ba` |
-| Heading/H2 | Playfair Display Medium | 28/36 · 24/32 | 0% | Form and card titles: Create your account, question text, hero card title | `372afeb5fe834004b194336fa772c5878c1e7455` |
+| Display | Inter Bold | 56/64 desktop · 36/44 mobile | −2% | Marketing and hero headlines (rare in the app) | `abacf31d682047621c1b8830fead1ddf620d2d58` |
+| Heading/H1 | Inter Semi Bold | 36/44 · 28/36 | −2% | Screen title (Good morning, Alex), big metric values in stat cards | `1a34ee7966e24a2f9af8ea7d5ce03b061c76f5ba` |
+| Heading/H2 | Inter Semi Bold | 28/36 · 24/32 | −2% | Form and card titles: Create your account, question text, hero card title | `372afeb5fe834004b194336fa772c5878c1e7455` |
 | Title | Inter Semi Bold | 18/24 | 0% | Card section title: Your skills, Recent sessions, Focus skills | `8117726880f13b82550cb4a0d845966c5182a2d1` |
 | Body/L | Inter Regular | 16/24 | 0% | Main paragraph text, input value, option title | `c1955dca0433e52bd2044ed6cecd7343b895da78` |
 | Body/M | Inter Regular | 14/20 | 0% | Secondary text: stat labels, meta lines, helper text | `de5483461d8fab0fbdca28f0aac694ee596985c4` |
