@@ -1,8 +1,14 @@
 # Flowchart rules (FigJam, generate_diagram)
 
-- Mermaid `flowchart LR`. Pass the project's FigJam `fileKey` so the board lands in the user's project.
-- Shapes: oval `([Start])` for start and end; rectangle `[A1 · Sign up]` for screens, always with a code; diamond `{Code correct?}` for system decisions, no code; parallelogram `[/Email with code/]` for external events (push, SMS, email); `subgraph` for lanes (A · Sign up and onboarding).
-- Every arrow carries a label with the user's action: `A1 -->|taps Create account| A4`. Decision exits are Yes / No.
-- Node ids in camelCase Latin (`signUp`, `verifyEmail`); never `end`, `subgraph`, `graph` as ids.
-- No emoji, no HTML, no `\n` in labels; quote labels with special characters: `A4["A4 · Verify email (6 digits)"]`.
-- Missing screens get a dashed note until they exist; replace them with the real screens when they are built.
+Load the Figma skill `figma-generate-diagram` before calling `generate_diagram`. One flowchart per feature, Mermaid `flowchart LR`, drawn into the project's FigJam board (pass its `fileKey`).
+
+1. Lanes = `subgraph` with ids `laneA`, `laneB`…, title "A · Name". Lane order follows the user's path.
+2. Screens = rectangles `a1["A1 · Name"]`; code and name exactly as in the brief's Screens table.
+3. Conditions and system decisions = diamonds `codeOk{"Code correct?"}`, no code (they are not screens). Exits are Yes / No.
+4. Start and end = ovals `start([Opens the app])`. Push, SMS or email = parallelogram `mail[/Email with a code/]`.
+5. Every arrow between screens carries the user's action in their words: `a1 -->|"taps Create account"| a4`. A transition the system makes on its own has no label.
+6. Inside a lane, the main path comes first; branches and exceptions follow it.
+7. Node ids are Latin camelCase (`signUp`, `verifyEmail`); never `end`, `graph` or `subgraph`.
+8. No emoji, no HTML, no `\n` in labels; quote labels with special characters.
+9. After generating: compare nodes with the brief's Screens table (codes and names), then paste the board link into the brief's Flowchart section.
+10. A screen that does not exist yet stays a node on the board; it is built later, never skipped.

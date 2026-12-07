@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.0 — 2026-12-07
+
+Second skill, suits-brainstorm, matches the "From idea to layout" lesson.
+
+- suits-brainstorm walks from idea to two artifacts: `features/<feature>/brief.md` and a FigJam flowchart. Steps: frame (one question at a time), diverge (5+ options), test assumptions, converge on lanes and screens, confirm, write the brief, generate the flowchart, cross-check.
+- brief-template.md: problem, goal and metric, platforms and themes, flows by lane, screens table (Code, Screen, When, What's on it, States), rules, open questions with who decides, FigJam link.
+- flow-rules.md: lanes as subgraphs, screen nodes "A1 · Name", diamonds without codes, user-action labels, missing screens kept as nodes.
+- First brief written with it: Suits mobile (31 screens, 5 lanes, 5 open questions). FigJam tab arrows now chain C1 → C2 → C3 → C4 → C5, same as the Figma section.
+
 ## 1.3.0 — 2026-12-07
 
 Flow page matches the "From idea to layout" lesson.
