@@ -1,6 +1,6 @@
 ---
 name: suits-figma
-description: "v1.5.0 — Building Figma layouts on the Suits design system (LSAT and bar exam prep, navy on white, Inter, tie wordmark logo, Lex the owl mascot) and flow to design: from a brief and a flowchart (features/<feature>/brief.md + FigJam) it builds two sections, mobile and web, with lanes, screen codes, labels, When lines, notes and arrows cloned from FigJam. Component catalog, tokens, sizes, desktop and mobile rules. Use when building any Suits screen, form, onboarding step, dashboard, card, list, settings, checkout, modal, mobile or web layout; when choosing a component, color, spacing, text style, icon or size; when turning a brief and flowchart into screens (flow to design, mobile and web); when reviewing a Suits mockup. Triggers: Suits, flow to design, mobile and web, from a brief and a flowchart, дизайн-система Suits, собери экран, макет, мобильная версия, веб-версия, флоу, секция, сценарий по брифу, компонент, токен, Figma layout."
+description: "v1.5.1 — Building Figma layouts on the Suits design system (LSAT and bar exam prep, navy on white, Inter, tie wordmark logo, Lex the owl mascot) and flow to design: from a brief and a flowchart (features/<feature>/brief.md + FigJam) it builds two sections, mobile and web, with lanes, screen codes, labels, When lines, notes and arrows cloned from FigJam. Component catalog, tokens, sizes, desktop and mobile rules. Use when building any Suits screen, form, onboarding step, dashboard, card, list, settings, checkout, modal, mobile or web layout; when choosing a component, color, spacing, text style, icon or size; when turning a brief and flowchart into screens (flow to design, mobile and web); when reviewing a Suits mockup. Triggers: Suits, flow to design, UX law, WCAG, accessibility, defend a design decision, mobile and web, from a brief and a flowchart, дизайн-система Suits, собери экран, макет, мобильная версия, веб-версия, флоу, секция, сценарий по брифу, компонент, токен, Figma layout."
 ---
 
 # Suits design system — how to build layouts
@@ -15,6 +15,7 @@ Source file: **UI-UX**, fileKey `X5edmJw6NnG64psO3ee7s7`. Components, variables,
 | references/tokens.md | collections, modes, all variables with values and keys, text and effect styles | binding colors, spacing, radius, sizes, text |
 | references/icons.md | icon names, ids, keys, typical use | you need an icon |
 | references/arrows.md | how to clone and wire flow arrows, arrow rules | laying out a flow section |
+| references/ux-laws-wcag.md | UX laws and WCAG 2.2 criteria, each tied to the rule here that applies it, plus a defence template | explaining or defending a design decision, accessibility review |
 | references/changelog.md | version history | releasing a new version |
 
 ## Hard rules
@@ -144,3 +145,4 @@ Before building a flow, read the feature brief (`features/<feature>/brief.md`) a
 13. Layout first, arrows second (references/arrows.md): clones of the FigJam arrow on `_service`, attached to the screens, one per flowchart transition, same label, straight, weight 4, arrowhead at the end only, `text/accent` color, never through a screen, named `Arrow · <label>`.
 14. Adding or removing a screen: renumber codes along the path without gaps and fix labels, When lines and arrows. Reattach arrows before deleting a screen.
 15. Before handing off, screenshot the section and check: no arrow crosses a screen, no overlapping labels, every flowchart node is in the section.
+16. Be ready to defend: for any element, name the rule in this file that placed it and the UX law or WCAG 2.2 criterion behind it (references/ux-laws-wcag.md).

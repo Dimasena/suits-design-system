@@ -40,4 +40,5 @@ Restart Claude Code after installing. Claude also needs the Figma connection (Fi
 - `references/tokens.md` — variables, modes, text and effect styles
 - `references/icons.md` — icon pack
 - `references/arrows.md` — flow arrows cloned from FigJam
+- `references/ux-laws-wcag.md` — UX laws and WCAG 2.2 tied to the rules, for defending decisions
 - `references/changelog.md` — versions

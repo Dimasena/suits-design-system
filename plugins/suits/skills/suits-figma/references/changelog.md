@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.1 — 2026-12-18
+
+Defence material.
+
+- New references/ux-laws-wcag.md: 12 UX laws (Fitts, Hick, Jakob, Gestalt proximity, common region and similarity, Von Restorff, Miller, Doherty, peak-end, Tesler, aesthetic-usability) and 12 WCAG 2.2 criteria (including the new 2.5.8, 2.4.11, 3.3.7, 3.3.8, 3.2.6), each tied to the Suits rule that applies it, plus a 4-step defence template.
+- Flow to design rule 16: be ready to name the rule and the law or criterion behind any element.
+- FigJam board: the 32 real-screen images were refreshed from the Light screens on Mobile flow (new tie wordmark logo).
+
 ## 1.5.0 — 2026-12-18
 
 Four skills from idea to design.
