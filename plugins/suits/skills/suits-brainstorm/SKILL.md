@@ -1,6 +1,6 @@
 ---
 name: suits-brainstorm
-description: "v1.4.0 — Product thinking partner for Suits (LSAT, bar exam and MPRE prep). Turns a feature idea into two artifacts before any screen is drawn: features/<feature>/brief.md and a FigJam flowchart. Asks one question at a time, generates at least 5 solutions, tests the riskiest assumption, lists screens with codes and waits for ok, then writes the brief and draws the flowchart with generate_diagram. Draws no mockups. Use when the user has a new idea, new feature, flow or scenario, asks to brainstorm, plan screens, write a brief or make a flowchart before design. Triggers: Suits, brainstorm, idea, new feature, flow, flowchart, brief, screen list, бриф, идея фичи, сценарий, флоу, блок-схема."
+description: "v1.4.1 — Product thinking partner for Suits (LSAT, bar exam and MPRE prep). Turns a feature idea into two artifacts before any screen is drawn: features/<feature>/brief.md and a FigJam flowchart. Asks one question at a time, generates at least 5 solutions, tests the riskiest assumption, lists screens with codes and waits for ok, then writes the brief and draws the flowchart with generate_diagram. Draws no mockups. Use when the user has a new idea, new feature, flow or scenario, asks to brainstorm, plan screens, write a brief or make a flowchart before design. Triggers: Suits, brainstorm, idea, new feature, flow, flowchart, brief, screen list, бриф, идея фичи, сценарий, флоу, блок-схема."
 ---
 
 # Suits brainstorm — from idea to brief and flowchart

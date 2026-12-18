@@ -43,7 +43,7 @@ How to insert:
 
 ## Logo
 
-Lapels mark (navy jacket, white shirt, gold tie) + Inter wordmark. On light is the default (sidebar, Top bar, auth panels); On dark only on navy surfaces.
+Tie wordmark: "Suits" in Inter Bold 28 where the letter i is a gold tie (knot = the dot, blade = the stem). Wordmark only: no icon, no tile, so it never reads as a button. On light (navy letters) is the default on white, subtle and card surfaces (sidebar, Top bar, auth panels); On dark (white letters) only on `surface/brand` navy. Never recolor the tie, never replace it with a normal i, never put the logo in a filled square, circle or pill. Height 36.
 
 | Property | Type | Values / default |
 |---|---|---|

@@ -1,6 +1,6 @@
 ---
 name: suits-figma
-description: "v1.4.0 — Building Figma layouts on the Suits design system (LSAT and bar exam prep, navy on white, Inter, Lapels logo, Lex the owl mascot): component catalog, tokens, sizes, desktop and mobile rules, plus laying out a feature flow as a section with lanes, screen codes, labels, notes and arrows from a FigJam flowchart. Use when building any Suits screen, form, onboarding step, dashboard, card, list, settings, checkout, modal or mobile layout; when choosing a component, color, spacing, text style, icon or size; when laying out a flow, section or scenario by brief; when reviewing a Suits mockup. Triggers: Suits, дизайн-система Suits, собери экран, макет, мобильная версия, флоу, секция, сценарий по брифу, компонент, токен, Figma layout."
+description: "v1.4.1 — Building Figma layouts on the Suits design system (LSAT and bar exam prep, navy on white, Inter, tie wordmark logo, Lex the owl mascot): component catalog, tokens, sizes, desktop and mobile rules, plus laying out a feature flow as a section with lanes, screen codes, labels, notes and arrows from a FigJam flowchart. Use when building any Suits screen, form, onboarding step, dashboard, card, list, settings, checkout, modal or mobile layout; when choosing a component, color, spacing, text style, icon or size; when laying out a flow, section or scenario by brief; when reviewing a Suits mockup. Triggers: Suits, дизайн-система Suits, собери экран, макет, мобильная версия, флоу, секция, сценарий по брифу, компонент, токен, Figma layout."
 ---
 
 # Suits design system — how to build layouts
@@ -53,7 +53,7 @@ Source file: **UI-UX**, fileKey `X5edmJw6NnG64psO3ee7s7`. Components, variables,
 | List of past sessions | Session row (Last=True on the final row) | inside a card |
 | "or continue with" / group separator | Divider (With label True / False) | Fill width |
 | User initials | Avatar S (40) or L (96) | — |
-| Brand | Logo (Lapels mark): On light on white and subtle surfaces, On dark only on navy | — |
+| Brand | Logo (tie wordmark: the i in Suits is a gold tie, no icon tile): On light on white, subtle and card surfaces; On dark only on `surface/brand` navy (white letters vanish on white) | — |
 | Welcome, success, waiting or empty moment | Mascot (Lex): Pose=Hi welcome / tips / empty, Celebrate success, Thinking loading / hints | one per screen; mobile 96–160 wide, desktop panels 200 |
 | **Desktop** app navigation | Sidebar (Active = section), left edge, height Fill | 280 wide |
 | **Mobile** app navigation | Tab bar (Active = section), pinned to the bottom; icons are built in | 390 wide |

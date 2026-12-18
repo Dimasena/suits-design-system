@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.1 — 2026-12-18
+
+New logo: it no longer looks like a button.
+
+- Logo: the Lapels mark in a rounded navy tile is gone. The new logo is a wordmark: "Suits" in Inter Bold 28 where the letter i is a gold tie (knot = the dot, blade = the stem). No icon, no tile. Explorations (open lapels, tie as the i, collar and tie) stay on the Logo page.
+- On light has navy letters; On dark has white letters and goes only on `surface/brand`. 36 On dark instances that sat on white screens (Main and the light copies on Mobile flow) were swapped to On light.
+- Rule: never put the logo in a filled square, circle or pill; never replace the tie with a normal i.
+
 ## 1.4.0 — 2026-12-07
 
 Second skill, suits-brainstorm, matches the "From idea to layout" lesson.
