@@ -8,7 +8,7 @@
     {
       "name": "suits",
       "source": "./plugins/suits",
-      "description": "Suits design system: brainstorm skill (brief + FigJam flowchart) and design skill (Figma layouts, tokens, flow sections)"
+      "description": "Suits: four skills from idea to design: product-brainstorming, grilling, idea-to-flow and suits-figma (flow to design, mobile and web)"
     }
   ]
 }

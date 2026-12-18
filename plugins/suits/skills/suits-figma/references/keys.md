@@ -70,7 +70,7 @@ Lex the owl. Welcome, success, waiting and empty moments. One per screen, never 
 
 ## Heading (flow annotation)
 
-Flow pages only. Size=XL section header, L lane title (390 wide), M screen label (480 wide, Title + When line).
+Flow pages only. Size=XL section header, L lane title (one screen wide), M screen label (480 wide, Title + When line).
 
 | Property | Type | Values / default |
 |---|---|---|
@@ -454,7 +454,7 @@ Exposed nested instance: `badge` → Tone, Label.
 
 ## Top bar (mobile)
 
-Mobile header, 390 wide. Type=Brand: logo + avatar on tab-root screens. Type=Back: back button + title + optional Secondary M action (Exit, Save, Retake).
+Mobile header, Fill width of the screen (375 on new screens, 390 on older ones). Type=Brand: logo + avatar on tab-root screens. Type=Back: back button + title + optional Secondary M action (Exit, Save, Retake).
 
 | Property | Type | Values / default |
 |---|---|---|
@@ -471,7 +471,7 @@ Exposed nested instances: `avatar` (Brand) → Initials; `action` (Back) → But
 
 ## Tab bar (mobile)
 
-Mobile bottom navigation with the same 5 sections as Sidebar. 390 wide, pinned to the bottom of the screen. White bar (`surface/card`) with a 1 px top border; each tab shows a Navigation/* icon above a Caption label. Active tab: icon `action/primary`, label `text/primary`; others: `icon/muted`, `text/secondary`. Icons are already set per tab in every variant.
+Mobile bottom navigation with the same 5 sections as Sidebar. Fill width of the screen (375 on new screens), pinned to the bottom. White bar (`surface/card`) with a 1 px top border; each tab shows a Navigation/* icon above a Caption label. Active tab: icon `action/primary`, label `text/primary`; others: `icon/muted`, `text/secondary`. Icons are already set per tab in every variant.
 
 | Property | Type | Values / default |
 |---|---|---|

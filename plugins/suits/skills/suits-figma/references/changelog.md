@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.0 — 2026-12-18
+
+Four skills from idea to design.
+
+- Added product-brainstorming (Anthropic, Apache 2.0) and grilling (Matt Pocock, MIT), copied unchanged with their LICENSE files.
+- suits-brainstorm is now idea-to-flow: it starts where grilling ends, takes the agreed decisions, writes `features/<feature>/brief.md` (new Decisions section and a Platforms column in the screens table) and draws the FigJam flowchart. It no longer brainstorms.
+- suits-figma learned "Flow to design": one feature, two sections "<Feature> — mobile" (375 × 812) and "<Feature> — web" (1440 × 1024) with the same codes, lanes and arrows. New mobile screens are 375 × 812; Top bar and Tab bar fill the screen width.
+
 ## 1.4.1 — 2026-12-18
 
 New logo: it no longer looks like a button.

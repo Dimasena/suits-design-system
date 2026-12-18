@@ -1,6 +1,6 @@
 # Flowchart rules (FigJam, generate_diagram)
 
-Load the Figma skill `figma-generate-diagram` before calling `generate_diagram`. One flowchart per feature, Mermaid `flowchart LR`, drawn into the project's FigJam board (pass its `fileKey`).
+Load the Figma skill `figma-generate-diagram` before calling `generate_diagram`. One flowchart per feature, Mermaid `flowchart LR`, drawn into the project's FigJam board "Suits mobile flow" (pass fileKey `v4zGdhvEezxYl1FqypNh50`, never a new Drafts file). One lane frame = one flow.
 
 1. Lanes = `subgraph` with ids `laneA`, `laneB`…, title "A · Name". Lane order follows the user's path.
 2. Screens = rectangles `a1["A1 · Name"]`; code and name exactly as in the brief's Screens table.

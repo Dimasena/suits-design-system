@@ -1,7 +1,7 @@
 {
   "name": "suits",
-  "description": "Suits design system: brainstorm skill (brief + FigJam flowchart) and design skill (Figma layouts, component catalog, tokens, flow sections with arrows)",
-  "version": "1.4.1",
+  "description": "Suits: four skills from idea to design: product-brainstorming, grilling, idea-to-flow (brief + FigJam flowchart) and suits-figma (flow to design: mobile and web Figma sections on the Suits design system)",
+  "version": "1.5.0",
   "author": {
     "name": "Dimasena"
   },
