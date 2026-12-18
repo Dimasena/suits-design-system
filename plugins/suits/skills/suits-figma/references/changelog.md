@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.2 — 2026-12-19
+
+Fixes from the first end-to-end test run (feature: Saved questions).
+
+- Screen labels on mobile are 320 wide, so vertical arrows pass beside them (480 wide labels on a 375 screen were crossed by every vertical arrow).
+- One theme: notes go in the lower third to the right of the screen; column step 1100 mobile, 2400 web.
+- arrows.md: rebind the cloned arrow's stroke to `text/accent` (the pasted FigJam arrow is red); tags with long labels sit about 420 px away.
+- keys.md: Top bar Back action is a nested Button, set its Label; keep the title to one line.
+
 ## 1.5.1 — 2026-12-18
 
 Defence material.

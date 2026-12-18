@@ -16,6 +16,8 @@ a.connectorLineType = 'STRAIGHT';
 a.connectorStartStrokeCap = 'NONE';
 a.connectorEndStrokeCap = 'ARROW_LINES';
 a.strokeWeight = 4;
+// the pasted FigJam arrow keeps its own color (the Suits one is red): always rebind it
+a.strokes = [figma.variables.setBoundVariableForPaint({ type: 'SOLID', color: { r: 0, g: 0, b: 0 } }, 'color', textAccent)];
 await figma.loadFontAsync(a.text.fontName);
 a.text.characters = label;
 a.name = `Arrow · ${label}`;
@@ -32,7 +34,7 @@ a.connectorStart = { endpointNodeId: from.id, position: { x: x - from.x, y: from
 a.connectorEnd   = { endpointNodeId: to.id,   position: { x: x - to.x,   y: 0 } };
 ```
 
-Keep "Go to" tags about 230 px right of the screen (or 200 px below it) so the label fits on the line.
+Keep "Go to" and "From" tags about 230 px from the screen (or 200 px below it) so the label fits on the line; for a long label (30+ characters) use about 420 px.
 
 ## Fallback: vector arrows
 

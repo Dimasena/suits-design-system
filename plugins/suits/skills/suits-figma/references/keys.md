@@ -454,7 +454,7 @@ Exposed nested instance: `badge` → Tone, Label.
 
 ## Top bar (mobile)
 
-Mobile header, Fill width of the screen (375 on new screens, 390 on older ones). Type=Brand: logo + avatar on tab-root screens. Type=Back: back button + title + optional Secondary M action (Exit, Save, Retake).
+Mobile header, Fill width of the screen (375 on new screens, 390 on older ones). Type=Brand: logo + avatar on tab-root screens. Type=Back: back button + title + optional Secondary M action (Exit, Save, Retake). The action is a nested Button: set its Label (it shows "Button" otherwise). Keep the title to one line on 375 (about 20 characters).
 
 | Property | Type | Values / default |
 |---|---|---|
